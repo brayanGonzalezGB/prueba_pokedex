@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokédex</title>
+  <link rel="icon" href="pokedex-icon-19.jpg" type="image/jpg">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Pokédex</h1>
+
+    <form id="search-form">
+      <input type="text" id="search-input" placeholder="Buscar por nombre o tipo" />
+      <button type="submit">Buscar</button>
+   <a href="index.html">
+    <button type="button" >Inicio </button>
+</a>
+    </form>
+
+    <div id="loader" class="loader hidden">Cargando... 
+    </div>
+
+    <div id="pokemon-list" class="pokemon-list"></div>
+
+    <div id="pokemon-detail" class="pokemon-detail hidden"></div>
+
+</div>
+  <script src="jscript.js"></script>
+</body>
+</html>
